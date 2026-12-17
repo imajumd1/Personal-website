@@ -14,10 +14,17 @@ document.addEventListener("DOMContentLoaded", async () => {
     const roleEl = document.querySelector(".hero-role");
     const headline = document.querySelector(".hero h1");
     const pitch = document.querySelector(".hero .pitch");
-    if (eyebrow) eyebrow.textContent = h.eyebrow || "Builder Executive";
+    if (eyebrow) eyebrow.textContent = h.eyebrow || "Builder Executive - Product and Tech";
     if (nameEl) nameEl.textContent = h.name || site.brand || "Ishita Majumdar";
     if (roleEl) {
-      roleEl.textContent = h.roleLine || "Chief Data & AI Officer, formerly VP of Data Analytics Platforms at eBay";
+      const roleLine = (h.roleLine || "").trim();
+      if (roleLine) {
+        roleEl.textContent = roleLine;
+        roleEl.hidden = false;
+      } else {
+        roleEl.textContent = "";
+        roleEl.hidden = true;
+      }
     }
     if (headline) headline.textContent = h.headline || "";
     if (pitch) {
@@ -36,7 +43,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     }
 
     const primary = document.querySelector(".hero .btn-primary");
-    const secondary = document.querySelector(".hero .btn-ghost");
+    const secondary = document.querySelector(".hero .btn-row a.btn-ghost");
     if (primary && h.ctaPrimary) {
       primary.textContent = h.ctaPrimary.label || primary.textContent;
       primary.href = h.ctaPrimary.href || primary.href;
@@ -45,6 +52,8 @@ document.addEventListener("DOMContentLoaded", async () => {
       secondary.textContent = h.ctaSecondary.label || secondary.textContent;
       secondary.href = h.ctaSecondary.href || secondary.href;
     }
+
+    bindValuesPill(content.biography?.humanValues);
 
     const whatHead = document.getElementById("what-i-do-head");
     if (whatHead) {
@@ -59,8 +68,39 @@ document.addEventListener("DOMContentLoaded", async () => {
     renderImpact((h.selectedImpact || []).slice(0, 6));
   } catch (err) {
     console.error(err);
+    bindValuesPill();
   }
 });
+
+const DEFAULT_HUMAN_VALUES = [
+  { title: "Lead with Influence", text: "I move people by explaining the why and earning trust, not by relying on a title." },
+  { title: "Build Consensus", text: "I bring the right voices together and find the shared goal, so decisions hold up." },
+  { title: "Resolve Conflicts", text: "I look for the real issue, listen with empathy, and find a path both sides can accept." },
+  { title: "Learn from Mistakes", text: "I take risks, own what goes wrong, and turn the lesson into something the team can use." },
+  { title: "Be a Connector", text: "I connect people and ideas, and I love building communities around a common purpose." }
+];
+
+function bindValuesPill(items) {
+  const pill = document.getElementById("values-pill");
+  const panel = document.getElementById("values-panel");
+  const grid = document.getElementById("values-grid");
+  if (!pill || !panel || !grid || pill.dataset.bound === "1") return;
+  pill.dataset.bound = "1";
+  const list = Array.isArray(items) && items.length ? items : DEFAULT_HUMAN_VALUES;
+  grid.innerHTML = list.map(item => `
+    <article class="belief-card">
+      <h3>${escapeHtml(item.title || "")}</h3>
+      <p>${escapeHtml(item.text || "")}</p>
+    </article>
+  `).join("");
+  pill.addEventListener("click", () => {
+    const open = panel.hasAttribute("hidden");
+    panel.toggleAttribute("hidden", !open);
+    pill.setAttribute("aria-expanded", open ? "true" : "false");
+    pill.classList.toggle("is-open", open);
+    if (open) panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  });
+}
 
 function renderProof(items) {
   const el = document.getElementById("proof-metrics");

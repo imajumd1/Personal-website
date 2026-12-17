@@ -31,11 +31,12 @@
 </nav>
 
 <header class="hero hero-exec">
-  <div class="wrap hero-columns">
+  <div class="wrap">
+  <div class="hero-columns">
     <div class="hero-copy reveal in">
-      <span class="eyebrow">Builder Executive</span>
+      <span class="eyebrow">Builder Executive - Product and Tech</span>
       <p class="hero-name">Ishita Majumdar</p>
-      <p class="hero-role">Chief Data & AI Officer, formerly VP of Data Analytics Platforms at eBay</p>
+      <p class="hero-role" hidden></p>
       <h1 class="pitch-headline">I build the strategy, platforms, and organizations that turn Data + AI into business outcomes.</h1>
       <div class="pitch">
         <p>Curiosity has shaped my two decades of technology leadership. From defining data strategy, developing platforms and tools at scale, to advancing agentic AI, I thrive on solving complex, unresolved challenges; turning emerging technologies into scalable solutions that directly address real customer pain points.</p>
@@ -43,9 +44,14 @@
       <div class="btn-row">
         <a class="btn btn-primary" href="biography.html#beliefs">Beliefs that shape my work</a>
         <a class="btn btn-ghost" href="ai-journey.html">Building with AI</a>
+        <button type="button" class="btn btn-ghost" id="values-pill" aria-expanded="false" aria-controls="values-panel">My Human Values</button>
       </div>
     </div>
     <div class="hero-image reveal in" role="img" aria-label="Portrait of Ishita Majumdar"></div>
+  </div>
+  <div class="values-panel" id="values-panel" hidden>
+    <div class="beliefs-grid" id="values-grid"></div>
+  </div>
   </div>
 </header>
 

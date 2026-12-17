@@ -85,17 +85,6 @@ document.addEventListener("DOMContentLoaded", async () => {
       `).join("") || `<p style="color:var(--ink-soft);">Recognition coming soon.</p>`;
     }
 
-    const valuesEl = document.getElementById("values-grid");
-    if (valuesEl) {
-      const values = Array.isArray(b.humanValues) ? b.humanValues : [];
-      valuesEl.innerHTML = values.map(item => `
-        <article class="belief-card">
-          <h3>${escapeHtml(item.title || "")}</h3>
-          <p>${escapeHtml(item.text || "")}</p>
-        </article>
-      `).join("") || `<p style="color:var(--ink-soft);">Values coming soon.</p>`;
-    }
-
     const beliefs = document.getElementById("beliefs-grid");
     if (beliefs) {
       const items = content.home?.beliefs || [];
