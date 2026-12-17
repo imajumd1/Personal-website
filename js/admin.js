@@ -978,7 +978,8 @@ function gatherContent() {
       bioDownload: ($("#bio-download")?.value || content.biography?.bioDownload || "").trim(),
       career,
       callouts,
-      recognition: callouts
+      recognition: callouts,
+      humanValues: content.biography?.humanValues || []
     },
     education: {
       eyebrow: $("#edu-eyebrow").value.trim(),

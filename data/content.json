@@ -320,12 +320,12 @@
     "title": "Ishita Majumdar",
     "lede": "<p>I'm a mathematician by training: analytical, objective, and happiest on a hard problem.<br>I lead by influence and empathy, and I use Data and AI to inform judgment, not replace it.</p>",
     "quote": "Technology creates value only when people can trust it, use it, and act on it",
-    "summary": "<p>I'm a mathematician by training, so I'm analytical and I try to think objectively. I like hard problems, and I'm happiest working on a real challenge. I use both kinds of thinking that Daniel Kahneman describes: fast, intuitive System 1 and slow, deliberate System 2, and I try to know which one a decision needs.</p><p>The human side matters just as much to me. I lead by influence, build bridges between teams, move legacy systems toward something new, take risks when they're worth taking, and use empathy to work with many different kinds of people. Along the way I've honed my Data and AI skills, and I use them to inform my judgment, not replace it, so decisions rest on both good data and good sense.</p><p>I’m a technology executive and builder with 25+ years across engineering, product, data platforms, and enterprise AI.</p><p>My career has taken me from architecting complex systems to building global technology platforms, leading data organizations, founding an AI startup, and now shaping enterprise Data + AI strategy.</p><p>I thrive on developing people, teams, and organizations, and I have scaled both product and data organizations to deliver technology solutions.</p><p>Through every chapter, one principle has stayed constant: technology creates value only when people can trust it, use it, and act on it.</p><p>Today at Relanto, I focus on turning Data + AI into measurable business outcomes, while staying close enough to the technology to lead with judgment, not just strategy.</p>",
+    "summary": "<p>I'm a mathematician by training, so I'm analytical and I try to think objectively. I like hard problems, and I'm happiest working on a real challenge. I use both kinds of thinking that Daniel Kahneman describes: fast, intuitive System 1 and slow, deliberate System 2, and I try to know which one a decision needs.</p><p>The human side matters just as much to me. I lead by influence, build bridges between teams, move legacy systems toward something new, take risks when they're worth taking, and use empathy to work with many different kinds of people. Along the way I've honed my Data and AI skills, and I use them to inform my judgment, not replace it, so decisions rest on both good data and good sense.</p>",
     "builder": "<p>I lead as an executive first; building the teams, culture, and operational structures required to ship complex products at scale. At the same time, I intentionally stay close to the build. Maintaining visibility into the work allows me to ensure direct alignment with customer needs, and apply sound technical and business judgment to push products over the finish line.</p><p>For key v1 initiatives, I am closely involved in the initial scoping and planning exercise, staying hands-on until the framework is mature enough for autonomous team execution. Today, leveraging modern AI tooling allows me to engage directly with technical realities, transforming traditional executive sponsorship into active, high-leverage guidance.</p>",
     "bios": {
       "short": "Ishita Majumdar is a builder-executive with 25+ years across engineering, product, data platforms, and enterprise AI transformation. She shapes the systems, platforms, and organizations that turn Data + AI into measurable business outcomes and stays close enough to the technical work to lead with judgment, not slideware.",
       "medium": "Ishita Majumdar is a technology executive who progressed from engineering complex systems to platform building, product leadership, data executive roles, and AI transformation leadership. Over more than twenty-five years, including senior roles at eBay, technology strategy at Huawei, and three U.S. patents, she has scaled trusted data platforms, product organizations, and global teams. She co-founded a human-centered AI startup for families navigating special needs, then returned to enterprise leadership at Relanto. Her through line is consistent: stay close to the build, make trusted data usable for every worker, and treat transformation as architecture plus behavior so AI delivers durable business outcomes rather than pilots that never leave the lab. Named a Top 10 Data Innovator and CDO Magazine Global Data Power Woman, she mentors first-time builders while leading enterprise intelligence strategies that connect platforms, people, and measurable results.",
-      "full": "<p>I'm a mathematician by training, so I'm analytical and I try to think objectively. I like hard problems, and I'm happiest working on a real challenge. I use both kinds of thinking that Daniel Kahneman describes: fast, intuitive System 1 and slow, deliberate System 2, and I try to know which one a decision needs.</p><p>The human side matters just as much to me. I lead by influence, build bridges between teams, move legacy systems toward something new, take risks when they're worth taking, and use empathy to work with many different kinds of people. Along the way I've honed my Data and AI skills, and I use them to inform my judgment, not replace it, so decisions rest on both good data and good sense.</p><p>I’m a technology executive and builder with 25+ years across engineering, product, data platforms, and enterprise AI.</p><p>My career has taken me from architecting complex systems to building global technology platforms, leading data organizations, founding an AI startup, and now shaping enterprise Data + AI strategy.</p><p>I thrive on developing people, teams, and organizations, and I have scaled both product and data organizations to deliver technology solutions.</p><p>Through every chapter, one principle has stayed constant: technology creates value only when people can trust it, use it, and act on it.</p><p>Today at Relanto, I focus on turning Data + AI into measurable business outcomes, while staying close enough to the technology to lead with judgment, not just strategy.</p>"
+      "full": "<p>I'm a mathematician by training, so I'm analytical and I try to think objectively. I like hard problems, and I'm happiest working on a real challenge. I use both kinds of thinking that Daniel Kahneman describes: fast, intuitive System 1 and slow, deliberate System 2, and I try to know which one a decision needs.</p><p>The human side matters just as much to me. I lead by influence, build bridges between teams, move legacy systems toward something new, take risks when they're worth taking, and use empathy to work with many different kinds of people. Along the way I've honed my Data and AI skills, and I use them to inform my judgment, not replace it, so decisions rest on both good data and good sense.</p>"
     },
     "headshot": "images/hero/ishita-portrait.jpg",
     "bioDownload": "",
@@ -405,6 +405,28 @@
       {
         "title": "Community Builder",
         "text": "<p>Led eBay’s global Women in Technology community of 2,000 volunteers and have spent much of my career mentoring and supporting the next generation of technology leaders.</p>"
+      }
+    ],
+    "humanValues": [
+      {
+        "title": "Lead with Influence",
+        "text": "I move people by explaining the why and earning trust, not by relying on a title."
+      },
+      {
+        "title": "Build Consensus",
+        "text": "I bring the right voices together and find the shared goal, so decisions hold up."
+      },
+      {
+        "title": "Resolve Conflicts",
+        "text": "I look for the real issue, listen with empathy, and find a path both sides can accept."
+      },
+      {
+        "title": "Learn from Mistakes",
+        "text": "I take risks, own what goes wrong, and turn the lesson into something the team can use."
+      },
+      {
+        "title": "Be a Connector",
+        "text": "I connect people and ideas, and I love building communities around a common purpose."
       }
     ]
   },
