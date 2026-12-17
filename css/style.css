@@ -411,6 +411,18 @@ a { color: inherit; text-decoration: none; }
 }
 .btn-ghost:hover { border-color: var(--ink); }
 
+/* Hero CTAs: no solid black fill; keep label readable like the ghost siblings */
+.hero .btn-row .btn-primary {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--line);
+}
+.hero .btn-row .btn-primary:hover {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
 .btn-row { display: flex; gap: 12px; flex-wrap: wrap; }
 
 /* ---------- Highlight bullets / pillars ---------- */
