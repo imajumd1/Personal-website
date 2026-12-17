@@ -53,8 +53,6 @@ document.addEventListener("DOMContentLoaded", async () => {
       secondary.href = h.ctaSecondary.href || secondary.href;
     }
 
-    bindValuesPill(content.biography?.humanValues);
-
     const whatHead = document.getElementById("what-i-do-head");
     if (whatHead) {
       const headEyebrow = whatHead.querySelector(".eyebrow");
@@ -65,42 +63,19 @@ document.addEventListener("DOMContentLoaded", async () => {
 
     renderProof(h.proofMetrics || []);
     renderWhatIDo(h.whatIDo || []);
+    renderMyValues(content.biography?.humanValues);
     renderImpact((h.selectedImpact || []).slice(0, 6));
   } catch (err) {
     console.error(err);
-    bindValuesPill();
   }
 });
 
 const DEFAULT_HUMAN_VALUES = [
-  { title: "Lead with Influence", text: "I move people by explaining the why and earning trust, not by relying on a title." },
-  { title: "Build Consensus", text: "I bring the right voices together and find the shared goal, so decisions hold up." },
-  { title: "Resolve Conflicts", text: "I look for the real issue, listen with empathy, and find a path both sides can accept." },
-  { title: "Learn from Mistakes", text: "I take risks, own what goes wrong, and turn the lesson into something the team can use." },
-  { title: "Be a Connector", text: "I connect people and ideas, and I love building communities around a common purpose." }
+  { title: "Influence & Consensus", text: "Leading by influence and bringing people to a shared decision." },
+  { title: "Resolving Conflicts", text: "Finding the real issue and a path both sides can accept." },
+  { title: "Learning from Mistakes", text: "Battle-scarred and wiser, turning every setback into team wisdom." },
+  { title: "Being a Connector", text: "Connecting people and ideas around a common purpose." }
 ];
-
-function bindValuesPill(items) {
-  const pill = document.getElementById("values-pill");
-  const panel = document.getElementById("values-panel");
-  const grid = document.getElementById("values-grid");
-  if (!pill || !panel || !grid || pill.dataset.bound === "1") return;
-  pill.dataset.bound = "1";
-  const list = Array.isArray(items) && items.length ? items : DEFAULT_HUMAN_VALUES;
-  grid.innerHTML = list.map(item => `
-    <article class="belief-card">
-      <h3>${escapeHtml(item.title || "")}</h3>
-      <p>${escapeHtml(item.text || "")}</p>
-    </article>
-  `).join("");
-  pill.addEventListener("click", () => {
-    const open = panel.hasAttribute("hidden");
-    panel.toggleAttribute("hidden", !open);
-    pill.setAttribute("aria-expanded", open ? "true" : "false");
-    pill.classList.toggle("is-open", open);
-    if (open) panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
-  });
-}
 
 function renderProof(items) {
   const el = document.getElementById("proof-metrics");
@@ -122,6 +97,21 @@ function renderWhatIDo(items) {
   el.classList.remove("pillars-3", "pillars-5");
   el.classList.add("pillars-4");
   el.innerHTML = items.map((p, i) => `
+    <article class="pillar-card">
+      <span class="num">${String(i + 1).padStart(2, "0")}</span>
+      <h3>${escapeHtml(p.title || "")}</h3>
+      <p>${escapeHtml(p.text || "")}</p>
+    </article>
+  `).join("");
+}
+
+function renderMyValues(items) {
+  const el = document.getElementById("my-values-grid");
+  if (!el) return;
+  const list = Array.isArray(items) && items.length ? items : DEFAULT_HUMAN_VALUES;
+  el.classList.remove("pillars-3", "pillars-5");
+  el.classList.add("pillars-4");
+  el.innerHTML = list.map((p, i) => `
     <article class="pillar-card">
       <span class="num">${String(i + 1).padStart(2, "0")}</span>
       <h3>${escapeHtml(p.title || "")}</h3>

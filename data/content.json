@@ -409,24 +409,20 @@
     ],
     "humanValues": [
       {
-        "title": "Lead with Influence",
-        "text": "I move people by explaining the why and earning trust, not by relying on a title."
+        "title": "Influence & Consensus",
+        "text": "Leading by influence and bringing people to a shared decision."
       },
       {
-        "title": "Build Consensus",
-        "text": "I bring the right voices together and find the shared goal, so decisions hold up."
+        "title": "Resolving Conflicts",
+        "text": "Finding the real issue and a path both sides can accept."
       },
       {
-        "title": "Resolve Conflicts",
-        "text": "I look for the real issue, listen with empathy, and find a path both sides can accept."
+        "title": "Learning from Mistakes",
+        "text": "Battle-scarred and wiser, turning every setback into team wisdom."
       },
       {
-        "title": "Learn from Mistakes",
-        "text": "I take risks, own what goes wrong, and turn the lesson into something the team can use."
-      },
-      {
-        "title": "Be a Connector",
-        "text": "I connect people and ideas, and I love building communities around a common purpose."
+        "title": "Being a Connector",
+        "text": "Connecting people and ideas around a common purpose."
       }
     ]
   },
