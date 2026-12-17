@@ -902,6 +902,13 @@ a { color: inherit; text-decoration: none; }
   max-width: 62ch;
   font-size: 1.05rem;
 }
+.page-hero .lede.lede-wide {
+  max-width: none;
+  width: 100%;
+}
+.page-hero .lede p + p {
+  margin-top: 0.85em;
+}
 
 .page-body {
   padding: 48px 0 90px;
