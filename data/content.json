@@ -11,7 +11,7 @@
     "name": "Ishita Majumdar",
     "roleLine": "​",
     "headline": "I build the strategy, platforms, and organizations that turn Data + AI into business outcomes.",
-    "pitch": "<p>Curiosity has shaped my two decades of technology leadership. From defining data strategy, developing platforms and tools at scale, to advancing agentic AI, I thrive on solving complex, unresolved challenges; turning emerging technologies into scalable solutions that directly address real customer pain points.</p>",
+    "pitch": "<p>Curiosity has shaped my career in technology leadership. I explore new frontiers, I learn, I use it, and then build with it. From defining data strategy and building platforms at scale to advancing agentic AI, I bring a mathematician's mindset to hard problems. I think them through, prove what works objectively, and turn emerging technologies into solutions that address real customer pain points.</p>",
     "heroImage": "images/hero/ishita-portrait.jpg",
     "heroLabel": "Ishita Majumdar",
     "ctaPrimary": {
@@ -42,10 +42,6 @@
       {
         "value": "150+",
         "label": "Business metrics via AI analytics"
-      },
-      {
-        "value": "25+",
-        "label": "Years in technology"
       }
     ],
     "whatIDoEyebrow": "What I Do",
@@ -463,7 +459,14 @@
     "lede": "<p>Recent AI applications I designed, coded, deployed, and they run on cloud. What they do, why I built them, and what I learned. I cannot share Enterprise apps and solutions as part of my career. Instead I share some of my thoughts which led to personal productivity and effective time management.</p>",
     "story": "<p>I'm a senior technology executive who still builds. I set the enterprise data and AI vision, and I build enough myself to prove it before asking an organization to bet on it.</p><p>I help enterprises modernize fragmented data environments, strengthen governance, define modern architectures, and make the Buy-Build-Partner calls that determine whether a transformation lands. I work directly with business leaders to translate challenges into agentic architectures, then rapidly build MVPs on synthetic data to validate the opportunity.</p><p>Staying hands-on is deliberate: I work primarily in Cursor and Claude Code, often combining both, to take ideas from concept to cloud-hosted MVP myself. Once proven, my teams productionize on real client data, integrate it into the existing stack, and drive adoption through training and internal AI champions.</p><p>That's how I lead: set the vision, build enough to prove it, stay engaged through impact. My professional work is confidential, but my GitHub shows how I think and build.</p>",
     "githubUsername": "imajumd1",
-    "gitProjects": [],
+    "gitProjects": [
+      {
+        "name": "Translator Apps",
+        "summary": "My daughter came to me with a very specific product brief: \"I want to understand Bengali conversations around me and follow Hindi movies—no reading or writing, just understanding.\" Existing language apps didn't fit how a fluent English speaker actually absorbs conversational quirks, slang, and tone. So I built my own using Claude Code. When standard text-to-speech voices butchered the Bengali and Hindi pronunciation, I recorded and cloned my own voice in ElevenLabs to capture the right cadence and inflection. What started as a weekend experiment is now a growing set of live tools built exactly the way I’d teach the languages myself. I have shared these with 20 folks or so for quality testing. I ask you to try them out too",
+        "image": "images/builds/translator-apps.jpg",
+        "repoUrl": ""
+      }
+    ],
     "featuredBuilds": [
       {
         "name": "Aurora Health Agent",
@@ -481,12 +484,6 @@
         "name": "Audiobook",
         "summary": "Convert any text into professional AI-generated audio using OpenAI's text-to-speech API, React frontend with an Express backend.",
         "image": "images/builds/audiobook.jpg",
-        "liveUrl": ""
-      },
-      {
-        "name": "Instagram Post (Cursor)",
-        "summary": "A mobile-first web app for creating beautiful 1080×1080 Instagram posts in under 30 seconds, templates, canvas export, and quick creative flow.",
-        "image": "images/builds/instagram-post.jpg",
         "liveUrl": ""
       },
       {
@@ -516,6 +513,7 @@
     ],
     "items": [
       {
+        "bucket": "personal",
         "name": "WAC: WhatsApp Convo",
         "summary": "Turns WhatsApp group chat exports into a searchable daily digest: thread summaries, action items, FAQ, curated media, and Ask WAC, a Q&A agent grounded only in the chat, with personal names redacted.",
         "why": "Reclaim time from muted 100+ member WhatsApp groups without missing the valuable information buried in the noise.",
@@ -524,9 +522,10 @@
         "image": "images/builds/wac.jpg",
         "liveUrl": "",
         "repoUrl": "https://github.com/imajumd1/WAC",
-        "bucket": "personal"
+        "docs": []
       },
       {
+        "bucket": "personal",
         "name": "Travel Agent",
         "summary": "A personalized travel shopping agent forked from Anthropic's Claude Commerce Agents: compare tickets across Expedia, Google Flights, and Travelocity in chat or a structured Search form, then save results or set in-app price watches.",
         "why": "Learn commerce-agent patterns by adapting Anthropic's blueprint into a travel MVP I can ship end to end.",
@@ -535,9 +534,10 @@
         "image": "images/builds/travel-agent.jpg",
         "liveUrl": "",
         "repoUrl": "https://github.com/imajumd1/commerce-agents",
-        "bucket": "personal"
+        "docs": []
       },
       {
+        "bucket": "personal",
         "name": "AI News Agent",
         "summary": "An intelligent agent that scrapes the latest AI developments and summarizes them across infrastructure (hardware, compute, MLOps) and frontier models.",
         "why": "Keep a weekly pulse on infrastructure and frontier-model news without drowning in feeds.",
@@ -546,20 +546,10 @@
         "image": "images/builds/ai-news-agent.jpg",
         "liveUrl": "",
         "repoUrl": "https://github.com/imajumd1/AI-News-Agent",
-        "bucket": "personal"
+        "docs": []
       },
       {
-        "name": "Instagram Post (Cursor)",
-        "summary": "A mobile-first web app for creating beautiful 1080×1080 Instagram posts in under 30 seconds, templates, canvas export, and quick creative flow.",
-        "why": "Ship a fast creative tool for square social posts without opening a design suite.",
-        "tech": "Mobile-first web, canvas export, Cursor",
-        "learned": "Tight creative constraints make the product feel finished sooner.",
-        "image": "images/builds/instagram-post.jpg",
-        "liveUrl": "",
-        "repoUrl": "https://github.com/imajumd1/instagrampost-cursor",
-        "bucket": "personal"
-      },
-      {
+        "bucket": "personal",
         "name": "Audiobook",
         "summary": "Convert any text into professional AI-generated audio using OpenAI's text-to-speech API, React frontend with an Express backend.",
         "why": "Turn arbitrary text into listen-able audio for accessibility and speed.",
@@ -568,9 +558,10 @@
         "image": "images/builds/audiobook.jpg",
         "liveUrl": "",
         "repoUrl": "https://github.com/imajumd1/audiobook",
-        "bucket": "personal"
+        "docs": []
       },
       {
+        "bucket": "personal",
         "name": "Lighthouse",
         "summary": "A full-stack app for discovering and tracking high-impact AI trends, Next.js frontend, FastAPI backend, MongoDB, and OpenAI.",
         "why": "Track high-impact AI trends with a full-stack research loop.",
@@ -579,7 +570,7 @@
         "image": "images/builds/lighthouse.jpg",
         "liveUrl": "",
         "repoUrl": "https://github.com/imajumd1/Lighthouse",
-        "bucket": "personal"
+        "docs": []
       },
       {
         "bucket": "personal",
@@ -590,7 +581,29 @@
         "learned": "A personal site is a product: content model and admin matter as much as the public pages.",
         "image": "images/builds/personal-website.jpg",
         "liveUrl": "",
-        "repoUrl": "https://github.com/imajumd1/Personal-website"
+        "repoUrl": "https://github.com/imajumd1/Personal-website",
+        "docs": []
+      },
+      {
+        "bucket": "personal",
+        "name": "Translator Apps",
+        "summary": "My daughter came to me with a very specific product brief: \"I want to understand Bengali conversations around me and follow Hindi movies—no reading or writing, just understanding.\" Existing language apps didn't fit how a fluent English speaker actually absorbs conversational quirks, slang, and tone. So I built my own using Claude Code. When standard text-to-speech voices butchered the Bengali and Hindi pronunciation, I recorded and cloned my own voice in ElevenLabs to capture the right cadence and inflection. What started as a weekend experiment is now a growing set of live tools built exactly the way I’d teach the languages myself. I have shared these with 20 folks or so for quality testing. I ask you to try them out too",
+        "why": "",
+        "tech": "",
+        "learned": "",
+        "image": "images/builds/translator-apps.jpg",
+        "liveUrl": "",
+        "repoUrl": "",
+        "docs": [
+          {
+            "label": "Bonglish (Bengali)",
+            "url": "https://bonglish-production.up.railway.app/#/"
+          },
+          {
+            "label": "Iskool (Hindi)",
+            "url": "https://hinglish-production.up.railway.app/#/"
+          }
+        ]
       },
       {
         "bucket": "enterprise",
@@ -610,6 +623,7 @@
         ]
       },
       {
+        "bucket": "enterprise",
         "name": "Aurora",
         "summary": "A specialized virtual health agent for Autism Spectrum Disorder, evidence-based information with a smooth experience and graceful handling of varied user input.",
         "why": "Give families navigating ASD a calmer, evidence-aware first stop for questions.",
@@ -618,7 +632,7 @@
         "image": "images/builds/aurora-health.jpg",
         "liveUrl": "",
         "repoUrl": "https://github.com/imajumd1/Aurorahealthagent",
-        "bucket": "enterprise"
+        "docs": []
       },
       {
         "bucket": "enterprise",
@@ -629,7 +643,8 @@
         "learned": "Automating seat-aware matching reduces manual grind and bias, and makes the ranking explainable.",
         "image": "images/builds/hr-resume-matching.jpg",
         "liveUrl": "",
-        "repoUrl": "https://github.com/imajumd1/HR-Matchmaker"
+        "repoUrl": "https://github.com/imajumd1/HR-Matchmaker",
+        "docs": []
       },
       {
         "bucket": "enterprise",
@@ -640,7 +655,8 @@
         "learned": "Triggers create decision opportunities; consent and fatigue have to be hard gates, not afterthoughts.",
         "image": "images/builds/nomad.jpg",
         "liveUrl": "",
-        "repoUrl": "https://github.com/imajumd1/NOMAD"
+        "repoUrl": "https://github.com/imajumd1/NOMAD",
+        "docs": []
       },
       {
         "bucket": "enterprise",
@@ -651,7 +667,8 @@
         "learned": "Conversational analysts need clean domain models, not just a chat box.",
         "image": "images/builds/skills-hr.jpg",
         "liveUrl": "",
-        "repoUrl": "https://github.com/imajumd1/skills-intelligence-HR-app"
+        "repoUrl": "https://github.com/imajumd1/skills-intelligence-HR-app",
+        "docs": []
       },
       {
         "bucket": "enterprise",
@@ -662,7 +679,8 @@
         "learned": "Preflight beats postmortems: catch spend, secrets, and abuse paths before strangers find them.",
         "image": "images/builds/vulnerability-scanner.jpg",
         "liveUrl": "",
-        "repoUrl": "https://github.com/imajumd1/vulnerability-scanner"
+        "repoUrl": "https://github.com/imajumd1/vulnerability-scanner",
+        "docs": []
       },
       {
         "bucket": "enterprise",
@@ -673,7 +691,8 @@
         "learned": "The product judgment is mapping your systems to backend contracts and keeping provenance gates in front of every write.",
         "image": "images/builds/commerce-agent.jpg",
         "liveUrl": "",
-        "repoUrl": "https://github.com/imajumd1/commerce-agents"
+        "repoUrl": "https://github.com/imajumd1/commerce-agents",
+        "docs": []
       },
       {
         "bucket": "enterprise",
@@ -890,7 +909,6 @@
     "items": [
       {
         "tag": "leadership",
-        "slug": "how-to-lead-under-pressure",
         "title": "How to Lead Under Pressure",
         "body": "<p>Uncle Ben's line lands differently when your product is data. With great data power comes great data responsibility. That is not a poster for the wall. It is the operating brief when you are asking an organization to change how it builds, moves, and trusts the information everything else depends on. Pressure in those moments is not noise. It is the signal that the stakes are real.</p>\n<p>I have lived that pressure across multi-year initiatives: a complete overhaul of an ecommerce technology stack, metal to apps, south to north; and a data-stack migration from a vendor monolith to a modular open-source foundation. In both cases the technical destination mattered less than whether the business could own the why. Tech cannot decide from and to for tech's sake. Business has to buy in on why the change helps customers and the company, and what it will feel like during the busiest shopping days of the year. My boss framed the ecommerce work bluntly: we were changing the engine of the plane while the plane was still flying.</p>\n\n<h3>Own the destiny, not the mandate</h3>\n<p>The data migration had a clear strategic spine. We needed to own our data-tech destiny instead of living inside expensive vendor lock-in. We were custodians of the company's data, and everyone else had to use it. That dual role forces a different posture. You do not get to optimize tech debt in private. You build bridges and consensus before every migration and every optimization, because the people who consume the platform will either carry the change or quietly route around it.</p>\n<p>The hard challenge was perception. We were seen, too often, as a tech organization that mandated Tech 2 over Tech 1 without explaining why. Under pressure, that reputation is lethal. People stop arguing with you in the room and start resisting you in the roadmap. Leading through that is less about louder architecture reviews and more about earning the right to ask for disruption.</p>\n\n<h3>Sell the why, one leader at a time</h3>\n<p>My method was deliberately unscalable at the start. I met each leader. I explained the why and the business impact for the company, for their organization, and for end customers. I went into the numbers: short-term cost and friction against long-term leverage. The conversations were candid, honest, and sometimes combative. That was the point. Consensus with give-and-take is not a workshop exercise. It is the product of people being allowed to push back until the tradeoffs are shared, not imposed.</p>\n<p>I also asked product organizations to nominate their best product architects into a centralized architecture team. The frame mattered: a We coalition, not an I decree. We borrowed those people at roughly half time as ambassadors while their home teams did the forklift work of migrating. Ambassadors carried context in both directions. They kept the center honest about product reality, and they kept the edges honest about platform constraints. Under pressure, translation is a leadership function.</p>\n\n<h3>Stay in the decision, not above it</h3>\n<p>I stayed deeply involved in decision-making. I listened as options were debated. I ultimately voted. Every question got an answer. There was no my-way-or-highway theater. Pressure tempts leaders to compress debate into compliance. That compression is expensive later, when unresolved objections resurface as missed dates, shadow systems, or quiet non-adoption.</p>\n<p>When conflicts surfaced, we resolved them. Every leader on the functional, multidisciplinary team had authority to deliver, decide, manage people, and escalate when stuck. Authority without escalation paths is theater. Escalation without timely detection is theater of a different kind. We built a culture of spotting small and big red flags early, then resolving them quickly. Leading under pressure is often just refusing to let a yellow flag age into a crisis because no one wanted an uncomfortable meeting.</p>\n\n<h3>Obsess over cost, time, and the people carrying both</h3>\n<p>I was obsessive about cost and timeline. Multi-year work fails when urgency is rhetorical. We hired A-plus program and product managers who treated execution as the job, not the afterthought. A strong communications team updated every level, including the C-suite, on progress across years. Visibility is not bureaucracy when the plane is still flying. It is how sponsors stay oriented and how teams stay honest about drift.</p>\n<p>We celebrated small and big milestones so people felt appreciated for carrying work that rarely fits neatly into a quarterly narrative. We also \"celebrated\" failures as chances to do things differently. An overhaul of this scale requires disruption and experimentation. If the only safe story is success, people hide the learning you need while the engine is still open on the wing.</p>\n\n<h3>What pressure actually asks of you</h3>\n<p>Leading under pressure, in these migrations, was never mainly about surviving the calendar. It was about holding two truths at once: the stack had to change, and the people who depend on it had to help choose how. Great data power without that responsibility becomes mandate. Responsibility without the hard conversations becomes delay dressed as empathy.</p>\n<p>The work is slower at the front: one leader at a time, numbers on the table, architects borrowed into a shared center, votes taken in the open, red flags escalated before they compound. Then the plane keeps flying while the engine changes, because enough of the organization believes the why and owns the how. That is the standard I hold myself to when the stakes are data, customers, and years of institutional trust.</p>",
         "category": "Leadership & Organizations",
