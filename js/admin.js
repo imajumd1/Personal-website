@@ -144,6 +144,15 @@ async function uploadFile(file, folder) {
   return data;
 }
 
+function revealNewCard(listSel, focusKey) {
+  const cards = $$(`${listSel} .item-card`);
+  const last = cards[cards.length - 1];
+  if (!last) return;
+  const top = last.getBoundingClientRect().top + window.scrollY - 96;
+  window.scrollTo({ top: Math.max(0, top), left: 0, behavior: "instant" });
+  last.querySelector(`[data-k=${focusKey}]`)?.focus({ preventScroll: true });
+}
+
 function bindNav() {
   $$("#admin-nav button").forEach(btn => {
     btn.addEventListener("click", () => {
@@ -608,6 +617,11 @@ function renderMusings() {
 function musingCard(item, i) {
   const el = document.createElement("div");
   el.className = "item-card";
+  const category = item.category || ({
+    tech: "AI & Enterprise Transformation",
+    leadership: "Leadership & Organizations",
+    life: "Data & Platforms"
+  }[item.tag] || "AI & Enterprise Transformation");
   el.innerHTML = `
     <div class="item-card-head">
       <strong>Musing ${i + 1}</strong>
@@ -622,6 +636,13 @@ function musingCard(item, i) {
         </select>
       </div>
       <div class="field"><label>Title</label><input data-k="title" value="${escapeHtml(item.title)}"></div>
+    </div>
+    <div class="field"><label>Category on the Blogs page</label>
+      <select data-k="category">
+        <option value="AI & Enterprise Transformation"${category === "AI & Enterprise Transformation" ? " selected" : ""}>AI &amp; Enterprise Transformation</option>
+        <option value="Data & Platforms"${category === "Data & Platforms" ? " selected" : ""}>Data &amp; Platforms</option>
+        <option value="Leadership & Organizations"${category === "Leadership & Organizations" ? " selected" : ""}>Leadership &amp; Organizations</option>
+      </select>
     </div>
     <div class="field"><label>Body</label><div data-rte-mount="body"></div></div>
   `;
@@ -804,6 +825,7 @@ function gatherContent() {
   const musings = collectFromCards($("#musings-list"), card => ({
     tag: $("[data-k=tag]", card).value,
     title: $("[data-k=title]", card).value.trim(),
+    category: $("[data-k=category]", card)?.value || "",
     body: getRteHtml(card, "body")
   }));
 
@@ -938,7 +960,7 @@ function gatherContent() {
     home: {
       eyebrow: $("#home-eyebrow").value.trim(),
       name: ($("#home-name")?.value || content.home.name || "Ishita Majumdar").trim(),
-      roleLine: ($("#home-roleLine")?.value || content.home.roleLine || "").trim(),
+      roleLine: ($("#home-roleLine")?.value ?? "").trim(),
       headline: $("#home-headline").value.trim(),
       pitch: getStaticRte("home-pitch"),
       heroImage: $("#home-heroImage").value.trim(),
@@ -1024,10 +1046,11 @@ function gatherContent() {
         const prev = (content.musings.items || [])[idx] || {};
         return {
           ...m,
-          category: prev.category || "",
+          category: m.category || prev.category || "",
           thesis: prev.thesis || "",
           readingTime: prev.readingTime || "",
-          date: prev.date || ""
+          date: prev.date || "",
+          ...(prev.slug ? { slug: prev.slug } : {})
         };
       })
     },
@@ -1151,26 +1174,40 @@ function bindActions() {
     renderAI();
   });
   $("#add-featured-build").addEventListener("click", () => {
+    content = gatherContent();
     content.aiJourney.featuredBuilds = content.aiJourney.featuredBuilds || [];
     content.aiJourney.featuredBuilds.push({ name: "New featured build", summary: "", image: "", liveUrl: "" });
     renderAI();
   });
-  $("#add-lab-item")?.addEventListener("click", () => {
-    content.aiLab = content.aiLab || { items: [], buckets: [] };
-    content.aiLab.items = content.aiLab.items || [];
-    content.aiLab.items.push({
-      bucket: "personal",
-      name: "New build",
-      summary: "",
-      why: "",
-      tech: "",
-      learned: "",
-      image: "",
-      liveUrl: "",
-      repoUrl: "",
-      docs: []
-    });
-    renderAI();
+  const addBuild = () => {
+    try {
+      content = gatherContent();
+      content.aiLab = content.aiLab || { items: [], buckets: [] };
+      content.aiLab.items = content.aiLab.items || [];
+      content.aiLab.items.push({
+        bucket: "personal",
+        name: "New build",
+        summary: "",
+        why: "",
+        tech: "",
+        learned: "",
+        image: "",
+        liveUrl: "",
+        repoUrl: "",
+        docs: []
+      });
+      renderAI();
+      revealNewCard("#ai-lab-items", "name");
+      setStatus("Build added. Edit it, then click Save all changes.", "ok");
+    } catch (err) {
+      setStatus(err.message || "Could not add build", "error");
+    }
+  };
+  $("#add-build")?.addEventListener("click", addBuild);
+  $("#add-lab-item")?.addEventListener("click", addBuild);
+  $$(".js-add-build").forEach(btn => {
+    if (btn.id === "add-lab-item") return;
+    btn.addEventListener("click", addBuild);
   });
   $("#add-speaking")?.addEventListener("click", () => {
     content.speaking = content.speaking || { items: [] };
@@ -1182,10 +1219,26 @@ function bindActions() {
     content.books.items.push({ title: "New book", author: "", cover: "", colors: ["#1f5f52", "#0a1f1a"], rating: 4, summary: "" });
     renderBooks();
   });
-  $("#add-musing").addEventListener("click", () => {
-    content.musings.items.push({ tag: "tech", title: "New blog", body: "", category: "AI & Enterprise Transformation" });
-    renderMusings();
-  });
+  const addMusing = () => {
+    try {
+      content = gatherContent();
+      content.musings = content.musings || { items: [] };
+      content.musings.items = content.musings.items || [];
+      content.musings.items.push({
+        tag: "tech",
+        title: "New blog",
+        body: "",
+        category: "AI & Enterprise Transformation"
+      });
+      renderMusings();
+      revealNewCard("#musings-list", "title");
+      setStatus("Musing added. Edit it, then click Save all changes.", "ok");
+    } catch (err) {
+      setStatus(err.message || "Could not add musing", "error");
+    }
+  };
+  $("#add-musing")?.addEventListener("click", addMusing);
+  $$(".js-add-musing").forEach(btn => btn.addEventListener("click", addMusing));
   $("#add-art").addEventListener("click", () => {
     content.art.items.push({ title: "New piece", image: "", colors: ["#1f5f52", "#b5651d"], aspect: 1, summary: "" });
     renderArt();

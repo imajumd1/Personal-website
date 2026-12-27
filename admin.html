@@ -30,7 +30,7 @@
     <button type="button" data-panel="impact">Impact</button>
     <button type="button" data-panel="biography">About / Bio</button>
     <button type="button" data-panel="education">Education</button>
-    <button type="button" data-panel="ai">AI Lab</button>
+    <button type="button" data-panel="ai">Builds</button>
     <button type="button" data-panel="books">Books</button>
     <button type="button" data-panel="musings">Blogs</button>
     <button type="button" data-panel="speaking">Speaking</button>
@@ -124,8 +124,11 @@
 
     <!-- AI -->
     <section class="panel" id="panel-ai">
-      <h2>AI Journey</h2>
-      <p class="panel-lede">Page heading, Building with AI story, GitHub username, featured builds, and AI Lab buckets.</p>
+      <h2>Builds</h2>
+      <p class="panel-lede">Add a Build here to publish it on the Builds page. Then fill the card and click Save all changes.</p>
+      <div class="add-toolbar">
+        <button type="button" class="btn btn-primary add-btn" id="add-build">+ Add build</button>
+      </div>
       <div class="row-2">
         <div class="field"><label>Eyebrow</label><input id="ai-eyebrow" placeholder="03 / AI Journey"></div>
         <div class="field"><label>Page title</label><input id="ai-title" placeholder="Building with AI"></div>
@@ -133,14 +136,13 @@
       <div class="field"><label>Page intro</label><div id="ai-lede"></div></div>
       <div class="field"><label>Building with AI</label><div id="ai-story"></div></div>
       <div class="field"><label>GitHub username</label><input id="ai-github"></div>
-      <h3 style="font-family:var(--serif); margin:28px 0 12px;">My Git Projects</h3>
-      <p class="hint">Each card needs a cover image, summary, and repo link.</p>
-      <div id="ai-git-projects"></div>
-      <button type="button" class="btn btn-ghost add-btn" id="add-git-project">+ Add Git project</button>
-      <h3 style="font-family:var(--serif); margin:28px 0 12px;">Featured Builds (legacy live URLs)</h3>
-      <p class="hint">Same card layout as Git projects: cover image, summary, and public live URL (Railway domain).</p>
-      <div id="ai-featured-builds"></div>
-      <button type="button" class="btn btn-ghost add-btn" id="add-featured-build">+ Add featured build</button>
+      <h3 style="font-family:var(--serif); margin:28px 0 12px;">Builds on the public page</h3>
+      <p class="hint">These cards appear under In production. Choose Personal or Enterprise, then add a summary and links.</p>
+      <div class="add-toolbar">
+        <button type="button" class="btn btn-ghost add-btn js-add-build" id="add-lab-item">+ Add build</button>
+      </div>
+      <div id="ai-lab-items"></div>
+      <button type="button" class="btn btn-ghost add-btn js-add-build">+ Add build</button>
       <h3 style="font-family:var(--serif); margin:28px 0 12px;">AI Lab buckets</h3>
       <p class="hint">Section titles and blurbs under In production on the Builds page.</p>
       <div class="row-2">
@@ -149,10 +151,14 @@
       </div>
       <div class="field"><label>Personal blurb</label><textarea id="ai-bucket-personal-blurb" rows="2"></textarea></div>
       <div class="field"><label>Enterprise blurb</label><textarea id="ai-bucket-enterprise-blurb" rows="2"></textarea></div>
-      <h3 style="font-family:var(--serif); margin:28px 0 12px;">AI Lab featured items</h3>
-      <p class="hint">Builds cards with bucket, why / tech / learned, and optional docs links.</p>
-      <div id="ai-lab-items"></div>
-      <button type="button" class="btn btn-ghost add-btn" id="add-lab-item">+ Add lab item</button>
+      <h3 style="font-family:var(--serif); margin:28px 0 12px;">My Git Projects</h3>
+      <p class="hint">Each card needs a cover image, summary, and repo link.</p>
+      <div id="ai-git-projects"></div>
+      <button type="button" class="btn btn-ghost add-btn" id="add-git-project">+ Add Git project</button>
+      <h3 style="font-family:var(--serif); margin:28px 0 12px;">Featured Builds (legacy live URLs)</h3>
+      <p class="hint">Older live-URL cards. The Builds page uses the Builds list above, so add new work with + Add build.</p>
+      <div id="ai-featured-builds"></div>
+      <button type="button" class="btn btn-ghost add-btn" id="add-featured-build">+ Add featured build</button>
     </section>
 
     <!-- Speaking -->
@@ -184,14 +190,17 @@
     <!-- Musings -->
     <section class="panel" id="panel-musings">
       <h2>Musings</h2>
-      <p class="panel-lede">Page heading and dateless opinions. Tag: tech, leadership, or life.</p>
+      <p class="panel-lede">Add a Musing here to publish it on the Blogs page. Then fill the card and click Save all changes.</p>
+      <div class="add-toolbar">
+        <button type="button" class="btn btn-primary add-btn" id="add-musing">+ Add musing</button>
+      </div>
       <div class="row-2">
         <div class="field"><label>Eyebrow</label><input id="musings-eyebrow" placeholder="05 / Musings"></div>
         <div class="field"><label>Page title</label><input id="musings-title" placeholder="My $0.02"></div>
       </div>
       <div class="field"><label>Page intro</label><div id="musings-lede"></div></div>
       <div id="musings-list"></div>
-      <button type="button" class="btn btn-ghost add-btn" id="add-musing">+ Add musing</button>
+      <button type="button" class="btn btn-ghost add-btn js-add-musing">+ Add musing</button>
     </section>
 
     <!-- Art -->

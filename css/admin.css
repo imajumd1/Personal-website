@@ -171,6 +171,7 @@
   padding: 16px;
   margin-bottom: 14px;
   background: #fcfcfa;
+  scroll-margin-top: 96px;
 }
 .item-card-head {
   display: flex;
@@ -343,3 +344,15 @@
   margin: 0.4em 0 0.5em;
 }
 .rte-editor a { color: var(--accent); }
+
+.add-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 22px;
+}
+.add-toolbar .btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
