@@ -26,9 +26,8 @@ function applySiteChrome(content, session) {
   document.querySelectorAll(".brand-text").forEach(el => { el.textContent = brand; });
   document.querySelectorAll(".footer-tagline").forEach(el => { el.textContent = tagline; });
 
-  if (document.title.includes(", ") || document.title.includes("–") || document.title.includes(" - ")) {
-    document.title = document.title.replace(/^.*?(?=\s*[, –-]\s*)/, brand);
-  }
+  const titled = document.title.match(/^(.+?)(\s*[,:–]\s+|\s+-\s+)(.+)$/);
+  if (titled) document.title = `${brand}${titled[2]}${titled[3]}`;
 
   document.querySelectorAll(".site-footer a[href^='mailto:'], a.btn[href^='mailto:']").forEach(el => {
     if (email) {
