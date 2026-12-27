@@ -693,59 +693,6 @@
         "liveUrl": "",
         "repoUrl": "https://github.com/imajumd1/commerce-agents",
         "docs": []
-      },
-      {
-        "bucket": "enterprise",
-        "name": "Scope and Design",
-        "summary": "The scope, design, and decision docs behind the enterprise builds, PRDs, frameworks, and README contracts I start from before writing code.",
-        "why": "I ask Cursor for scope.md and design.md first. Shipping without that paper trail is how MVPs become unhand-offable.",
-        "tech": "Markdown scope/design docs, PRDs, decision frameworks in Git",
-        "learned": "Docs are the handoff: teams reuse the design and requirements even when the code has to live inside their stack.",
-        "image": "images/builds/scope-and-design.jpg",
-        "liveUrl": "",
-        "repoUrl": "",
-        "docs": [
-          {
-            "label": "NOMAD Decisioning Framework",
-            "url": "https://github.com/imajumd1/NOMAD/blob/main/docs/DECISIONING_FRAMEWORK.md"
-          },
-          {
-            "label": "NOMAD README",
-            "url": "https://github.com/imajumd1/NOMAD/blob/main/README.md"
-          },
-          {
-            "label": "HR Matchmaker README",
-            "url": "https://github.com/imajumd1/HR-Matchmaker/blob/main/README.md"
-          },
-          {
-            "label": "Skills Intelligence README",
-            "url": "https://github.com/imajumd1/skills-intelligence-HR-app/blob/main/README.md"
-          },
-          {
-            "label": "Aurora README (scope)",
-            "url": "https://github.com/imajumd1/Aurorahealthagent/blob/main/README.md"
-          },
-          {
-            "label": "Commerce safety.md",
-            "url": "https://github.com/imajumd1/commerce-agents/blob/main/docs/safety.md"
-          },
-          {
-            "label": "Commerce backends.md",
-            "url": "https://github.com/imajumd1/commerce-agents/blob/main/docs/backends.md"
-          },
-          {
-            "label": "Commerce deployment.md",
-            "url": "https://github.com/imajumd1/commerce-agents/blob/main/docs/deployment.md"
-          },
-          {
-            "label": "Personal site scope.md",
-            "url": "https://github.com/imajumd1/Personal-website/blob/main/scope.md"
-          },
-          {
-            "label": "Personal site design.md",
-            "url": "https://github.com/imajumd1/Personal-website/blob/main/design.md"
-          }
-        ]
       }
     ]
   },
