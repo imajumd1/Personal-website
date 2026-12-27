@@ -517,7 +517,7 @@
         "name": "Translator Apps",
         "summary": "Bonglish and Iskool help a fluent English speaker understand Bengali conversations and follow Hindi movies, with no reading or writing required.",
         "why": "My daughter asked for a way to understand Bengali conversations around her and follow Hindi movies, just understanding, no reading or writing. Existing language apps did not fit how a fluent English speaker absorbs conversational quirks, slang, and tone.",
-        "tech": "Built with Claude Code. When standard text-to-speech voices butchered Bengali and Hindi pronunciation, I recorded and cloned my own voice in ElevenLabs to keep the right cadence and inflection.",
+        "tech": "Node.js and Express on Railway. Bongo and Guru run on Claude (claude-sonnet-5-5). Pronunciation uses recorded clips and an ElevenLabs clone of my own voice, levelled with ffmpeg, with the browser speech engine as fallback.",
         "learned": "A weekend experiment became live tools built the way I would teach the languages myself. About 20 people have tried them for quality testing, and I ask others to try them too.",
         "image": "images/builds/translator-apps.jpg",
         "liveUrl": "",
