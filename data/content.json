@@ -514,6 +514,27 @@
     "items": [
       {
         "bucket": "personal",
+        "name": "Translator Apps",
+        "summary": "My daughter came to me with a very specific product brief: \"I want to understand Bengali conversations around me and follow Hindi movies—no reading or writing, just understanding.\" Existing language apps didn't fit how a fluent English speaker actually absorbs conversational quirks, slang, and tone. So I built my own using Claude Code. When standard text-to-speech voices butchered the Bengali and Hindi pronunciation, I recorded and cloned my own voice in ElevenLabs to capture the right cadence and inflection. What started as a weekend experiment is now a growing set of live tools built exactly the way I’d teach the languages myself. I have shared these with 20 folks or so for quality testing. I ask you to try them out too",
+        "why": "",
+        "tech": "",
+        "learned": "",
+        "image": "images/builds/translator-apps.jpg",
+        "liveUrl": "",
+        "repoUrl": "",
+        "docs": [
+          {
+            "label": "Bonglish (Bengali)",
+            "url": "https://bonglish-production.up.railway.app/#/"
+          },
+          {
+            "label": "Iskool (Hindi)",
+            "url": "https://hinglish-production.up.railway.app/#/"
+          }
+        ]
+      },
+      {
+        "bucket": "personal",
         "name": "WAC: WhatsApp Convo",
         "summary": "Turns WhatsApp group chat exports into a searchable daily digest: thread summaries, action items, FAQ, curated media, and Ask WAC, a Q&A agent grounded only in the chat, with personal names redacted.",
         "why": "Reclaim time from muted 100+ member WhatsApp groups without missing the valuable information buried in the noise.",
@@ -583,27 +604,6 @@
         "liveUrl": "",
         "repoUrl": "https://github.com/imajumd1/Personal-website",
         "docs": []
-      },
-      {
-        "bucket": "personal",
-        "name": "Translator Apps",
-        "summary": "My daughter came to me with a very specific product brief: \"I want to understand Bengali conversations around me and follow Hindi movies—no reading or writing, just understanding.\" Existing language apps didn't fit how a fluent English speaker actually absorbs conversational quirks, slang, and tone. So I built my own using Claude Code. When standard text-to-speech voices butchered the Bengali and Hindi pronunciation, I recorded and cloned my own voice in ElevenLabs to capture the right cadence and inflection. What started as a weekend experiment is now a growing set of live tools built exactly the way I’d teach the languages myself. I have shared these with 20 folks or so for quality testing. I ask you to try them out too",
-        "why": "",
-        "tech": "",
-        "learned": "",
-        "image": "images/builds/translator-apps.jpg",
-        "liveUrl": "",
-        "repoUrl": "",
-        "docs": [
-          {
-            "label": "Bonglish (Bengali)",
-            "url": "https://bonglish-production.up.railway.app/#/"
-          },
-          {
-            "label": "Iskool (Hindi)",
-            "url": "https://hinglish-production.up.railway.app/#/"
-          }
-        ]
       },
       {
         "bucket": "enterprise",
